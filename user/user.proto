@@ -27,7 +27,6 @@ message TokenRequest {
 message AuthResponse {
   string token = 1;
 }
-
 message ValidateResponse {
   string user_id = 1;
   string role = 2;
